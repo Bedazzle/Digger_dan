@@ -1,0 +1,22 @@
+Digger Dan — disassembly
+========================
+
+This repository is a reverse-engineering / preservation project. It contains two
+kinds of material with different status:
+
+1. The ORIGINAL GAME — its machine code, graphics, screens, text and data
+   (everything reconstructed from the tape files, and the bytes those sources
+   assemble to). "Digger Dan" (OXYGEN Software, 1983) and all of its original
+   content remain the property of their respective copyright holders. It is
+   included here only for study, preservation and interoperability. No ownership
+   is claimed over it, and no licence is granted to it by this repository.
+
+2. The DISASSEMBLY WORK — the labels, comments, structure, documentation
+   (`docs/`, `README.md`) and the build/verify tooling (`tools/`). This is the
+   original work of the disassembly's author(s) and is released into the public
+   domain (you may use, modify and redistribute it freely, without restriction and
+   without warranty of any kind).
+
+If you intend to redistribute the assembled game or its assets, satisfy yourself
+that you have the right to do so in your jurisdiction. THE MATERIAL IS PROVIDED
+"AS IS", WITHOUT WARRANTY OF ANY KIND.

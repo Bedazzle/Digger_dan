@@ -1,0 +1,19 @@
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Z80 sources use one tab of indent (see the zx-disasm coding style)
+[*.asm]
+indent_style = tab
+end_of_line = lf
+
+[*.{md,py}]
+indent_style = space
+indent_size = 4
+end_of_line = lf
+
+[*.bat]
+end_of_line = crlf

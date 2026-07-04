@@ -1,0 +1,17 @@
+# Store text as LF (consistent with .editorconfig); never touch binary assets.
+* text=auto eol=lf
+
+*.asm  text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.bat  text eol=crlf
+
+# Binary game assets / tapes — never diff or convert line endings.
+*.bin  binary
+*.scr  binary
+*.tzx  binary
+*.tap  binary
+*.z80  binary
+*.sna  binary
+*.szx  binary
+*.zip  binary
